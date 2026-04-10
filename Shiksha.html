@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Shiksha Library</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;900&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins', sans-serif;
+}
+
+body{
+    background:#facc15;
+}
+
+/* TOP BAR */
+.topbar{
+    background:#fde047;
+    display:flex;
+    justify-content:space-between;
+    padding:10px 20px;
+    font-weight:bold;
+}
+
+/* MARQUEE */
+.marquee{
+    background:red;
+    color:white;
+    padding:8px;
+    font-weight:bold;
+    font-size:18px;
+}
+
+/* TITLE */
+.title{
+    background:#1e3a8a;
+    color:white;
+    text-align:center;
+    padding:40px 10px;
+}
+
+.title h1{
+    font-size:clamp(28px, 6vw, 50px);
+    font-weight:900;
+}
+
+/* NAV */
+.nav{
+    background:rgba(0,0,0,0.7);
+    text-align:center;
+    padding:15px;
+}
+
+.nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:600;
+}
+
+.nav a:hover{
+    color:gold;
+}
+
+/* IMAGE */
+.hero{
+    width:100%;
+    height:400px;
+    object-fit:cover;
+}
+
+/* SECTION */
+.section{
+    padding:40px 20px;
+    text-align:center;
+}
+
+/* BOX */
+.box-container{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:20px;
+}
+
+.box{
+    background:white;
+    padding:20px;
+    width:280px;
+    border-radius:10px;
+    box-shadow:0 5px 10px rgba(0,0,0,0.2);
+    text-align:left;
+}
+
+.box h2{
+    color:#1e3a8a;
+    margin-bottom:10px;
+}
+
+.box ul{
+    padding-left:20px;
+}
+
+/* BUTTON */
+.btn{
+    display:inline-block;
+    margin-top:15px;
+    padding:12px 25px;
+    background:#1e3a8a;
+    color:white;
+    border-radius:8px;
+    text-decoration:none;
+}
+
+.btn:hover{
+    background:gold;
+    color:black;
+}
+
+/* CONTACT */
+.call-btn{
+    display:inline-block;
+    padding:12px 20px;
+    background:green;
+    color:white;
+    border-radius:8px;
+    text-decoration:none;
+    margin-top:10px;
+}
+
+/* FOOTER */
+.footer{
+    background:#1e3a8a;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOP -->
+<div class="topbar">
+    <span>Mr. Rishabh Dhiman</span>
+    <span>📞 9193646064</span>
+</div>
+
+<!-- MARQUEE -->
+<div class="marquee">
+<marquee>📚 Welcome to Shiksha Library – Join Now & Start Your Learning Journey! Limited Seats for Study Hall 🚀</marquee>
+</div>
+
+<!-- TITLE -->
+<div class="title">
+    <h1>📚 Shiksha LIBRARY</h1>
+</div>
+
+<!-- NAV -->
+<div class="nav">
+    <a href="#home">Home</a>
+    <a href="#features">Features</a>
+    <a href="#timing">Timing</a>
+    <a href="#fees">Fees</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <a href="#address">Address</a>
+</div>
+
+<!-- HERO IMAGE -->
+<div id="home"></div>
+<img class="hero" src="library image.jpg" alt="Library Image">
+
+<!-- FEATURES -->
+<div class="section" id="features">
+<h2>Library Features</h2>
+
+<div class="box-container">
+
+<div class="box">
+<h2>📖 Study Environment</h2>
+<ul>
+<li>Silent Reading Hall</li>
+<li>AC Rooms</li>
+<li>Comfortable Chairs</li>
+</ul>
+</div>
+
+
+
+<div class="box">
+<h2>💻 Facilities</h2>
+<ul>
+<li>WiFi Available</li>
+<li>Charging Points</li>
+<li>Digital Notes</li>
+<li>Toilet</li>
+<li>R.O Water</li>
+<li>AC Study Hall</li>
+</ul>
+</div>
+
+</div>
+</div>
+
+<!-- TIMING -->
+<div class="section" id="timing">
+<h2>Library Timing</h2>
+<p>🕒 Monday to Sunday: 7:00 AM - 10:00 PM</p>
+</div>
+
+<!-- FEES -->
+<div class="section" id="fees">
+<h2> Fees</h2>
+<p>💰 Monthly Fee: ₹500</p>
+<p>💰 Yearly Fee: ₹6000</p>
+ 
+</div>
+
+<!-- ABOUT -->
+<div class="section" id="about">
+<h2>About Us</h2>
+<p>
+Shiksha Library provides a peaceful environment for students and readers.
+We aim to support education, competitive exams, and self-learning with a large collection of books and modern facilities.
+</p>
+</div>
+
+<!-- CONTACT -->
+<div class="section" id="contact">
+<h2>Contact Us</h2>
+<a href="tel:9193646064" class="call-btn">📞 Call Now</a><br><br>
+<a href="https://wa.me/9193646064" class="call-btn">💬 Contact on WhatsApp</a>
+</div>
+
+<!-- ADDRESS -->
+<div class="section" id="address">
+<h2>Address</h2>
+<p>📍 Near petrol pump, Morna Road, Bhopa, Muzaffarnagar (Uttar Pradesh)</p>
+</div>
+
+<!-- FOOTER -->
+<div class="footer">
+© 2026 Shiksha Library
+</div>
+
+</body>
+</html>
